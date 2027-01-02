@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:18:05.064Z",
+  "generated_at": "2027-01-02T09:06:21.429Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -213,6 +213,19 @@
       "path": "math/0017-covariance-and-correlation",
       "first_solved_at": "2027-01-02T08:18:03.685Z",
       "last_pushed_at": "2027-01-02T08:18:03.685Z"
+    },
+    "problem:1144": {
+      "kind": "problem",
+      "id": "1144",
+      "title": "Online Mean and Variance with Welford's Algorithm",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1144",
+      "path": "problems/1144-online-mean-and-variance-with-welford-s-algorithm",
+      "first_solved_at": "2027-01-02T09:06:20.398Z",
+      "last_pushed_at": "2027-01-02T09:06:20.398Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
